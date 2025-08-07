@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 32px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    height: 100vh;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+    background-color: #FDF6EC;
+    overflow-y: hidden;
+}
+
+.turn {
+    margin-bottom: 40px;
+    font-size: 28px;
+    font-weight: bold;
+    border-radius: 12px;
+    background-color: #ffffff;
+    padding: 20px 0;
+    width: 450px;
+    text-align: center;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 150px);
+    border: 2px #333 solid ;
+}
+
+.cell {
+    width: 150px;
+    height: 150px;
+    background-color: white;
+    border: 2px solid #333;
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+}
+
+.name-input {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#player1{
+    background-color: #F28B82;
+}
+
+#player2{
+    background-color: #AECBFA;
+}
+
+.name-input input {
+    color: #ffffff;
+    padding: 15px;
+    font-size: 28px;
+    width: 400px;
+    border: none;
+    border-radius: 8px;
+    transition: border-color 0.3s;
+}
+
+.name-input input::placeholder{
+    color: white;
+}
+
+.name-input input:focus {
+    border-color: #2A9D8F;
+    outline: none;
+}
+
+.name-input button {
+    background-color: #2A9D8F;
+    color: #ffffff;
+    padding: 8px 16px;
+    font-size: 28px;
+    cursor: pointer;
+    border-radius: 8px;
+    border: none;
+    transition: background-color 0.3s;
+}
+
+.name-input button:hover {
+    background-color: #21867A;
+}
+
+.game{
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.name-input h2 {
+    color: #264653;
+    margin-bottom: 40px;
+    font-size: 60px;
+}
+
+.player-form{
+    display: flex;
+    flex-direction: column;
+    padding: 50px;
+    border-radius: 12px;
+    gap: 40px;
+    background-color: white;
+}
+
+.restart-button {
+    margin-top: 40px;
+    padding: 10px 20px;
+    font-size: 24px;
+    color: #E76F51;
+    background-color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.restart-button:hover {
+    background-color: #D65C3A;
+}
